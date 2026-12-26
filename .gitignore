@@ -1,0 +1,9 @@
+/target/
+/build/
+/.idea/
+*.iml
+/.vscode/
+*.log
+/plugins/
+**/accounts.properties
+**/accounts-*.tmp

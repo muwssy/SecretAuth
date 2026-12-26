@@ -1,0 +1,14 @@
+name: SecretAuth
+version: '1.1.0'
+main: dev.muwssy.secretauth.SecretAuth
+api-version: '26.3'
+description: Авторизация на сервере через секретное слово в обычном чате.
+commands:
+  secretauth:
+    description: Управление регистрациями SecretAuth
+    usage: /secretauth reset <ник или UUID>
+    permission: secretauth.admin
+permissions:
+  secretauth.admin:
+    description: Позволяет сбрасывать секретные слова
+    default: op
